@@ -1906,7 +1906,7 @@ class FocusCalendarPanel(QWidget):
         for item in items:
             row_card = QFrame()
             row_card.setObjectName("planRowCard")
-            row_card.setFixedHeight(54)
+            row_card.setMinimumHeight(58)
             row_card.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
             done = bool(item["done"])
             accent = item["accent"] or "#38bdf8"
