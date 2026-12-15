@@ -1,0 +1,33 @@
+# Secrets & environment
+.env
+*.pem
+*.key
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime data, databases, logs & voiceprints
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Native C++20 build artifacts & binary libraries
+native/build/
+*.o
+*.a
+*.so
+
+# Heavy local ONNX / speech models
+models/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
